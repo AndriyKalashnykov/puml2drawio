@@ -27,7 +27,7 @@ PLANTUML_VERSION    := 1.2026.10
 DRAWIO_EXPORT_TAG   := v4.60.1
 # Minimal container used by diagrams-png for chown.
 # renovate: datasource=docker depName=alpine
-ALPINE_VERSION      := 3.24.4
+ALPINE_VERSION      := 3.25.0
 
 # Docker coordinates
 DOCKER_IMAGE    := $(APP_NAME)
